@@ -1,3 +1,4 @@
+![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/latest.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/1.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/2.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/3.png)
@@ -6,5 +7,4 @@
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/6.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/7.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/chat%20bubble%20color%20inheritance.png)
-![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/latest.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/message%20row.png)
