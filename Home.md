@@ -1,4 +1,4 @@
-![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/pictures%20and%20video/1.png)
+![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/pictures%20and%20video/latest.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/pictures%20and%20video/1.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/pictures%20and%20video/2.png)
 ![](https://github.com/wesleymccloy/Kik-for-the-Apple-Watch/blob/master/pictures%20and%20video/3.png)
